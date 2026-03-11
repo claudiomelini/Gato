@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Admin Betting Night</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900 text-white">
+<div class="container mx-auto p-4">
+<h1 class="text-3xl text-center mb-6">🔧 Admin Betting Night</h1>
+<div class="mb-4">
+<input type="password" id="adminPass" placeholder="Password admin" class="p-2 rounded text-black">
+<button onclick="loginAdmin()" class="bg-blue-600 px-3 py-1 rounded ml-2">Login</button>
+</div>
+<div id="bets" class="mt-6"></div>
+<div class="leaderboard mt-10">
+<h2 class="text-2xl font-bold mb-2">🏆 Classifica</h2>
+<div id="leaderboard"></div>
+</div>
+<script src="script.js"></script>
+</div>
+</body>
+</html>
